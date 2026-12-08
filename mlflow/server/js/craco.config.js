@@ -359,6 +359,8 @@ module.exports = function () {
           '@mlflow/mlflow/(.*)': '<rootDir>/$1',
           // mock files for recharts components
           '^recharts$': '<rootDir>/__mocks__/recharts.tsx',
+          // CRA/Jest does not resolve react-router v7 package.json "exports" subpaths (react-router/dom).
+          '^react-router/dom$': '<rootDir>/node_modules/react-router/dist/development/dom-export.js',
         };
 
         jestConfig.moduleNameMapper = moduleNameMapper;
