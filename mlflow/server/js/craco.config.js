@@ -345,6 +345,15 @@ module.exports = function () {
         jestConfig.transformIgnorePatterns = ['\\.pnp\\.[^\\/]+$', createIgnorePatternForESM()];
         jestConfig.globalSetup = '<rootDir>/scripts/global-setup.js';
 
+        // sanitize-html@2 uses htmlparser2@12, which imports the "entities/decode" and
+        // "entities/escape" package subpaths. Jest 27 does not support package exports,
+        // so point those subpaths at the files Node resolves for htmlparser2.
+        const htmlparser2Root = path.dirname(
+          path.dirname(require.resolve('htmlparser2', { paths: [path.dirname(require.resolve('sanitize-html'))] })),
+        );
+        const resolveEntitiesSubpath = (subpath) =>
+          require.resolve(`entities/${subpath}`, { paths: [htmlparser2Root] });
+
         const moduleNameMapper = {
           ...jestConfig.moduleNameMapper,
           // bugfix for ESM issue in remark, see: https://github.com/orgs/remarkjs/discussions/1247
@@ -352,6 +361,8 @@ module.exports = function () {
           'vfile/do-not-use-conditional-minpath': '<rootDir>/node_modules/vfile/lib/minpath.browser.js',
           'vfile/do-not-use-conditional-minproc': '<rootDir>/node_modules/vfile/lib/minproc.browser.js',
           'vfile/do-not-use-conditional-minurl': '<rootDir>/node_modules/vfile/lib/minurl.browser.js',
+          '^entities/decode$': resolveEntitiesSubpath('decode'),
+          '^entities/escape$': resolveEntitiesSubpath('escape'),
           // other aliases
           '@databricks/i18n': '<rootDir>/src/i18n/i18n',
           '@databricks/design-system/(.+)': '<rootDir>/node_modules/@databricks/design-system/dist/$1',
