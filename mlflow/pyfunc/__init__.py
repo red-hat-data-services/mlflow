@@ -573,6 +573,7 @@ from mlflow.utils.file_utils import (
 from mlflow.utils.mlflow_tags import MLFLOW_MODEL_IS_EXTERNAL
 from mlflow.utils.model_utils import (
     _add_code_from_conf_to_system_path,
+    _check_model_code_loading_allowed,
     _get_flavor_configuration,
     _get_flavor_configuration_from_ml_model_file,
     _get_overridden_pyfunc_model_config,
@@ -1108,7 +1109,15 @@ def load_model(
 
             .. Note:: Experimental: This parameter may change or be removed in a future
                 release without warning.
+
+    PyFunc model loading is refused when ``MLFLOW_ALLOW_MODEL_CODE_EXECUTION`` (or the
+    downstream alias ``MLFLOW_ALLOW_MODEL_CODE_LOADING``) is set to ``false``, because a PyFunc
+    model names the Python module that loads it.
     """
+    # Refuse model-supplied code before downloading or importing anything from the model. Pip
+    # requirement inference loads the user's own model while saving it, so it is exempted.
+    if not _MLFLOW_IN_CAPTURE_MODULE_PROCESS.get():
+        _check_model_code_loading_allowed("a PyFunc model")
 
     lineage_header_info = None
     if (
