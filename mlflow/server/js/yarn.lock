@@ -17622,6 +17622,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"diff@npm:4.0.2":
+  version: 4.0.2
+  resolution: "diff@npm:4.0.2"
+  checksum: 10c0/81b91f9d39c4eaca068eb0c1eb0e4afbdc5bb2941d197f513dd596b820b956fef43485876226d65d497bebc15666aa2aa82c679e84f65d5f2bfbf14ee46e32c1
+  languageName: node
+  linkType: hard
+
 "diff@npm:5.1.0":
   version: 5.1.0
   resolution: "diff@npm:5.1.0"
@@ -17629,10 +17636,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"diff@npm:^4.0.1":
+"diff@patch:diff@npm%3A4.0.2#yarn/patches/diff-npm-4.0.2-73133c7102.patch::locator=%40mlflow%2Fmlflow%40workspace%3A.":
   version: 4.0.2
-  resolution: "diff@npm:4.0.2"
-  checksum: 10c0/81b91f9d39c4eaca068eb0c1eb0e4afbdc5bb2941d197f513dd596b820b956fef43485876226d65d497bebc15666aa2aa82c679e84f65d5f2bfbf14ee46e32c1
+  resolution: "diff@patch:diff@npm%3A4.0.2#yarn/patches/diff-npm-4.0.2-73133c7102.patch::version=4.0.2&hash=1c343f&locator=%40mlflow%2Fmlflow%40workspace%3A."
+  checksum: 10c0/2e86a9ef23bf0b1b8ab625ff070807874bd1337a90e5e04df7d858443d10f209d6f89dbb10f522bf3a229d47571ce6e4348a96447e5288c8113feaf0b61515fe
+  languageName: node
+  linkType: hard
+
+"diff@patch:diff@npm%3A5.1.0#yarn/patches/diff-npm-5.1.0-d24d222280.patch::locator=%40mlflow%2Fmlflow%40workspace%3A.":
+  version: 5.1.0
+  resolution: "diff@patch:diff@npm%3A5.1.0#yarn/patches/diff-npm-5.1.0-d24d222280.patch::version=5.1.0&hash=2e9745&locator=%40mlflow%2Fmlflow%40workspace%3A."
+  checksum: 10c0/99709064f7cee5477787e029095e03333fa8bf8ca0366b63b5c6823db298e5f7af170f805318ff7f1faa71042b27d0e46503c5d891a429733ebb6bea2aaf6913
   languageName: node
   linkType: hard
 
