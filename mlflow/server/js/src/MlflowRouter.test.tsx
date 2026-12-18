@@ -3,7 +3,7 @@ import { render, waitFor } from '@testing-library/react';
 import React from 'react';
 
 import { WorkspaceRouterSync } from './MlflowRouter';
-import { useLocation, useNavigate, useSearchParams } from './common/utils/RoutingUtils';
+import { useLocation, useNavigate, useSearchParams, type NavigateFunction } from './common/utils/RoutingUtils';
 import { useWorkspaces } from './workspaces/hooks/useWorkspaces';
 import {
   extractWorkspaceFromSearchParams,
@@ -62,7 +62,7 @@ describe('WorkspaceRouterSync', () => {
       state: null,
       key: 'default',
     });
-    useNavigateMock.mockReturnValue(mockNavigate);
+    useNavigateMock.mockReturnValue(mockNavigate as unknown as NavigateFunction);
     useSearchParamsMock.mockReturnValue([new URLSearchParams('workspace=team-a'), jest.fn()]);
     mockWorkspaceState = {
       workspaces: [],

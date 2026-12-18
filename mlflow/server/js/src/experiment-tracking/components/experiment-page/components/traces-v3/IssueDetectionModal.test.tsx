@@ -4,7 +4,7 @@ import { renderWithDesignSystem, screen, waitFor } from '../../../../../common/u
 import { IssueDetectionModal } from './IssueDetectionModal';
 import { useCreateSecret } from '../../../../../gateway/hooks/useCreateSecret';
 import { useInvokeIssueDetection } from './hooks/useInvokeIssueDetection';
-import { useLocation, useNavigate } from '../../../../../common/utils/RoutingUtils';
+import { useLocation, useNavigate, type NavigateFunction } from '../../../../../common/utils/RoutingUtils';
 
 jest.mock('../../../../../gateway/hooks/useCreateSecret');
 jest.mock('./hooks/useInvokeIssueDetection');
@@ -167,7 +167,7 @@ describe('IssueDetectionModal', () => {
   beforeEach(() => {
     jest.clearAllMocks();
     mockNavigate = jest.fn();
-    jest.mocked(useNavigate).mockReturnValue(mockNavigate);
+    jest.mocked(useNavigate).mockReturnValue(mockNavigate as unknown as NavigateFunction);
     jest.mocked(useLocation).mockReturnValue({ search: '', pathname: '/', hash: '', state: null, key: 'default' });
     // Reset mock values
     mockModelSelectionValues = {
