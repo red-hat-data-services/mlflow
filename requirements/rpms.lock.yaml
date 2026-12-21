@@ -74,13 +74,13 @@ arches:
     name: python3.12-setuptools
     evr: 68.2.2-5.el9_6
     sourcerpm: python3.12-setuptools-68.2.2-5.el9_6.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/s/sqlite-3.34.1-12.el9_9.aarch64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/appstream/os/Packages/s/sqlite-3.34.1-13.el9_9.aarch64.rpm
     repoid: ubi-9-for-aarch64-appstream-rpms
-    size: 772384
-    checksum: sha256:c91e3dde80c4df3e057a20aa134bf9cc0db08ab72fb93f4a64903da872d2f618
+    size: 772796
+    checksum: sha256:22da2b635a3d9093fd376604479aaaa7a23ad89b7b546102e62b7b6b032d310b
     name: sqlite
-    evr: 3.34.1-12.el9_9
-    sourcerpm: sqlite-3.34.1-12.el9_9.src.rpm
+    evr: 3.34.1-13.el9_9
+    sourcerpm: sqlite-3.34.1-13.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/c/crypto-policies-scripts-20260714-1.git65b74f7.el9.noarch.rpm
     repoid: ubi-9-for-aarch64-baseos-rpms
     size: 111222
@@ -137,6 +137,13 @@ arches:
     name: python3-setuptools-wheel
     evr: 53.0.0-15.el9
     sourcerpm: python-setuptools-53.0.0-15.el9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/s/sqlite-libs-3.34.1-13.el9_9.aarch64.rpm
+    repoid: ubi-9-for-aarch64-baseos-rpms
+    size: 661514
+    checksum: sha256:74dd36184de34dba276dc347e3cc81f8d31c7274e6660dbbcfcb57664da1ee2b
+    name: sqlite-libs
+    evr: 3.34.1-13.el9_9
+    sourcerpm: sqlite-3.34.1-13.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/codeready-builder/os/Packages/o/openblas-threads-0.3.29-1.el9.aarch64.rpm
     repoid: codeready-builder-for-ubi-9-aarch64-rpms
     size: 3825499
@@ -229,12 +236,12 @@ arches:
     checksum: sha256:2c628f3a03a75a3b992db9dcd0999db7bd90c632b476ef77b996366d36f9a1cf
     name: python3.9
     evr: 3.9.25-17.el9_9.1
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/source/SRPMS/Packages/s/sqlite-3.34.1-12.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/source/SRPMS/Packages/s/sqlite-3.34.1-13.el9_9.src.rpm
     repoid: ubi-9-for-aarch64-baseos-source-rpms
-    size: 25131932
-    checksum: sha256:e12cdbf54fd62d3b91b49a0ce753a5e23b520393a80f76b49fc8f036c031468d
+    size: 25144856
+    checksum: sha256:f7f55d23f1d7d276b2bbc9f1c8a22deb361c0e96cc5dedfba7390a3470c104c1
     name: sqlite
-    evr: 3.34.1-12.el9_9
+    evr: 3.34.1-13.el9_9
   module_metadata: []
 - arch: ppc64le
   packages:
@@ -790,13 +797,13 @@ arches:
     name: python3.12-setuptools
     evr: 68.2.2-5.el9_6
     sourcerpm: python3.12-setuptools-68.2.2-5.el9_6.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/s/sqlite-3.34.1-12.el9_9.x86_64.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/appstream/os/Packages/s/sqlite-3.34.1-13.el9_9.x86_64.rpm
     repoid: ubi-9-for-x86_64-appstream-rpms
-    size: 783034
-    checksum: sha256:d747a019c038acbe4776e141dbaead2d1451a085783464d0fcad96b80aa30b1f
+    size: 783510
+    checksum: sha256:23209280f9123a5954b9d8855fdb5eb621034608df8434f6a46a0cc1ccbdf618
     name: sqlite
-    evr: 3.34.1-12.el9_9
-    sourcerpm: sqlite-3.34.1-12.el9_9.src.rpm
+    evr: 3.34.1-13.el9_9
+    sourcerpm: sqlite-3.34.1-13.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/c/crypto-policies-scripts-20260714-1.git65b74f7.el9.noarch.rpm
     repoid: ubi-9-for-x86_64-baseos-rpms
     size: 111222
@@ -860,6 +867,13 @@ arches:
     name: python3-setuptools-wheel
     evr: 53.0.0-15.el9
     sourcerpm: python-setuptools-53.0.0-15.el9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/s/sqlite-libs-3.34.1-13.el9_9.x86_64.rpm
+    repoid: ubi-9-for-x86_64-baseos-rpms
+    size: 666679
+    checksum: sha256:9f6bdd5ce5baba81c12a3e2dd7eaff26fa5c4c33a15045a1d5606d434f24c70a
+    name: sqlite-libs
+    evr: 3.34.1-13.el9_9
+    sourcerpm: sqlite-3.34.1-13.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/codeready-builder/os/Packages/o/openblas-threads-0.3.29-1.el9.x86_64.rpm
     repoid: codeready-builder-for-ubi-9-x86_64-rpms
     size: 5526706
@@ -958,10 +972,10 @@ arches:
     checksum: sha256:2c628f3a03a75a3b992db9dcd0999db7bd90c632b476ef77b996366d36f9a1cf
     name: python3.9
     evr: 3.9.25-17.el9_9.1
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/source/SRPMS/Packages/s/sqlite-3.34.1-12.el9_9.src.rpm
+  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/source/SRPMS/Packages/s/sqlite-3.34.1-13.el9_9.src.rpm
     repoid: ubi-9-for-x86_64-baseos-source-rpms
-    size: 25131932
-    checksum: sha256:e12cdbf54fd62d3b91b49a0ce753a5e23b520393a80f76b49fc8f036c031468d
+    size: 25144856
+    checksum: sha256:f7f55d23f1d7d276b2bbc9f1c8a22deb361c0e96cc5dedfba7390a3470c104c1
     name: sqlite
-    evr: 3.34.1-12.el9_9
+    evr: 3.34.1-13.el9_9
   module_metadata: []
