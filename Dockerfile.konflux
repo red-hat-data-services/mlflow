@@ -1,4 +1,4 @@
-ARG BASE_IMAGE=registry.redhat.io/ubi9/ubi-minimal-pqc:9.9@sha256:997d9371fcf2630a422e1ea906025ef2fa1dda2a7b8b359482ca2af72f6b4005
+ARG BASE_IMAGE=registry.redhat.io/ubi9/ubi-minimal-pqc:9.9@sha256:cb64f36e60a5774d1d17f4553ee4661351b6eea5560844927b54b6d604dc32a5
 
 FROM registry.access.redhat.com/ubi9/nodejs-24:9.7@sha256:06a4942584cad8a566450b5775c9564a09802f07a5c3cf2c9ea440aa84cec357 AS ui-builder
 WORKDIR /opt/app-root/src
@@ -21,7 +21,7 @@ RUN if [ -f /cachi2/cachi2.env ]; then \
     && NODE_OPTIONS="--max_old_space_size=3072" yarn build \
     && NODE_OPTIONS="--max_old_space_size=3072" MLFLOW_API_BASE_URL=/mlflow yarn build:federated
 
-FROM registry.access.redhat.com/ubi9/python-312:9.9@sha256:dce267d27032edabc2c78689933c4687a6a0d884a470705e9c8d2ef4650059c5 AS python-builder
+FROM registry.access.redhat.com/ubi9/python-312:9.9@sha256:8af138138d662b4a48329dcc7ea681390d0dad4b8b4e91beddcf89d089b552d8 AS python-builder
 WORKDIR /src
 USER 0
 COPY --chown=1001:0 . .
