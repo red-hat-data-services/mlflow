@@ -21,7 +21,7 @@ RUN if [ -f /cachi2/cachi2.env ]; then \
     && NODE_OPTIONS="--max_old_space_size=3072" yarn build \
     && NODE_OPTIONS="--max_old_space_size=3072" MLFLOW_API_BASE_URL=/mlflow yarn build:federated
 
-FROM registry.access.redhat.com/ubi9/python-312:9.9@sha256:631b66ddd62cd44f1fe80a647eb3f1ce6207acb040c33db0b2c153890d834c1f AS python-builder
+FROM registry.access.redhat.com/ubi9/python-312:9.9@sha256:8af138138d662b4a48329dcc7ea681390d0dad4b8b4e91beddcf89d089b552d8 AS python-builder
 WORKDIR /src
 USER 0
 COPY --chown=1001:0 . .
