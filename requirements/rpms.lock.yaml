@@ -137,13 +137,6 @@ arches:
     name: python3-setuptools-wheel
     evr: 53.0.0-15.el9
     sourcerpm: python-setuptools-53.0.0-15.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/baseos/os/Packages/s/sqlite-libs-3.34.1-13.el9_9.aarch64.rpm
-    repoid: ubi-9-for-aarch64-baseos-rpms
-    size: 661514
-    checksum: sha256:74dd36184de34dba276dc347e3cc81f8d31c7274e6660dbbcfcb57664da1ee2b
-    name: sqlite-libs
-    evr: 3.34.1-13.el9_9
-    sourcerpm: sqlite-3.34.1-13.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/aarch64/codeready-builder/os/Packages/o/openblas-threads-0.3.29-1.el9.aarch64.rpm
     repoid: codeready-builder-for-ubi-9-aarch64-rpms
     size: 3825499
@@ -385,13 +378,6 @@ arches:
     name: python3-setuptools-wheel
     evr: 53.0.0-15.el9
     sourcerpm: python-setuptools-53.0.0-15.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/baseos/os/Packages/s/sqlite-libs-3.34.1-13.el9_9.ppc64le.rpm
-    repoid: ubi-9-for-ppc64le-baseos-rpms
-    size: 759046
-    checksum: sha256:69ddb29bcbd2ea5cb18806a758cb0200d616fe77e2b4286fe6fcbb2b513e095e
-    name: sqlite-libs
-    evr: 3.34.1-13.el9_9
-    sourcerpm: sqlite-3.34.1-13.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/ppc64le/codeready-builder/os/Packages/o/openblas-threads-0.3.29-1.el9.ppc64le.rpm
     repoid: codeready-builder-for-ubi-9-ppc64le-rpms
     size: 4652547
@@ -626,13 +612,6 @@ arches:
     name: python3-setuptools-wheel
     evr: 53.0.0-15.el9
     sourcerpm: python-setuptools-53.0.0-15.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/baseos/os/Packages/s/sqlite-libs-3.34.1-13.el9_9.s390x.rpm
-    repoid: ubi-9-for-s390x-baseos-rpms
-    size: 653920
-    checksum: sha256:70b5ed6e1b146ebe815ec1c84ab06e303efff25848e481977c886f23c14ef799
-    name: sqlite-libs
-    evr: 3.34.1-13.el9_9
-    sourcerpm: sqlite-3.34.1-13.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/s390x/codeready-builder/os/Packages/o/openblas-threads-0.3.29-1.el9.s390x.rpm
     repoid: codeready-builder-for-ubi-9-s390x-rpms
     size: 3638809
@@ -881,13 +860,6 @@ arches:
     name: python3-setuptools-wheel
     evr: 53.0.0-15.el9
     sourcerpm: python-setuptools-53.0.0-15.el9.src.rpm
-  - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/baseos/os/Packages/s/sqlite-libs-3.34.1-13.el9_9.x86_64.rpm
-    repoid: ubi-9-for-x86_64-baseos-rpms
-    size: 666679
-    checksum: sha256:9f6bdd5ce5baba81c12a3e2dd7eaff26fa5c4c33a15045a1d5606d434f24c70a
-    name: sqlite-libs
-    evr: 3.34.1-13.el9_9
-    sourcerpm: sqlite-3.34.1-13.el9_9.src.rpm
   - url: https://cdn-ubi.redhat.com/content/public/ubi/dist/ubi9/9/x86_64/codeready-builder/os/Packages/o/openblas-threads-0.3.29-1.el9.x86_64.rpm
     repoid: codeready-builder-for-ubi-9-x86_64-rpms
     size: 5526706
