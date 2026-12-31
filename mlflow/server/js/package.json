@@ -74,7 +74,7 @@
     "http-proxy-middleware": "^1.0.3",
     "immutable": "3.8.1",
     "invariant": "^2.2.4",
-    "js-yaml": "^3.14.0",
+    "js-yaml": "^3.15.3",
     "leaflet": "^1.5.1",
     "lodash": "^4.17.21",
     "mod-arch-core": "^1.6.0",
@@ -242,7 +242,10 @@
     "rc-virtual-list@^3.0.3": "patch:rc-virtual-list@npm%3A3.2.0#yarn/patches/rc-virtual-list-npm-3.2.0-5efaefc12e.patch",
     "rc-virtual-list@^3.0.1": "patch:rc-virtual-list@npm%3A3.2.0#yarn/patches/rc-virtual-list-npm-3.2.0-5efaefc12e.patch",
     "csstype@^3.0.2": "3.0.11",
-    "nwsapi": "2.2.20"
+    "nwsapi": "2.2.20",
+    "js-yaml@^3.13.1": ">=3.15.3 <4.0.0",
+    "js-yaml@^4.0.0": ">=4.3.3 <5.0.0",
+    "js-yaml@^4.1.0": ">=4.3.3 <5.0.0"
   },
   "//": "homepage is hard to configure without resorting to env variables and doesn't play nicely with other webpack settings. This field should be removed.",
   "homepage": "static-files",
